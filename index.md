@@ -411,6 +411,10 @@ Peer reviewers for:
 - Engineering Structures
 - Engineering Applications of Artificial Intelligence
 - International Journal of Damage Mechanics
+- Case Studies in Construction Materials
+- Results in Engineering
+- Heliyon
+- Journal of Nuclear Materials
 - Journal of Materials Research and Technology
 - Structural Health Monitoring
 - International Journal of Pressure Vessels and Piping
